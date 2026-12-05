@@ -2,7 +2,7 @@
   <img src="assets/banner.svg" alt="Mavren — Software developer · Desktop applications" width="100%">
 </p>
 
-### Hi, I'm LordMoon
+### Hi, I'm Mavren
 
 I'm a software developer focused on building practical desktop applications: tools that solve a concrete problem, ship as real installers and keep themselves up to date.
 
