@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="LordMoon — Software developer · Desktop applications" width="100%">
+  <img src="assets/banner.svg" alt="Mavren — Software developer · Desktop applications" width="100%">
 </p>
 
 ### Hi, I'm LordMoon
