@@ -12,7 +12,7 @@ I'm a software developer focused on building practical desktop applications: too
 
 #### Buscador de Repuestos
 
-A desktop application for macOS that I designed and develop, for working with spare parts and preparing PDF quotes (*proformas*).
+A macOS desktop application I designed and developed to manage spare parts and generate PDF quotations (*proformas*).
 
 - Clear home screen built for everyday use
 - PDF quotes with a step-by-step guide for each part of the form
